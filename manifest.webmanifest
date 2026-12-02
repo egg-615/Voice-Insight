@@ -1,0 +1,9 @@
+{
+  "name": "VocalInsight",
+  "short_name": "VocalInsight",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111020",
+  "theme_color": "#17152b",
+  "description": "端末内で歌声を録音・簡易分析するアプリ"
+}
